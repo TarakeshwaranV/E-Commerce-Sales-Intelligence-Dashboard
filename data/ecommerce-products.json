@@ -1,0 +1,282 @@
+[
+  {
+    "productName": "iPhone 15 Pro 128GB",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 999.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "iPhone 15 Pro 128GB",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 1049.99,
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "productName": "iPhone 15 Pro 128GB",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 989.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "iPhone 15 Pro 128GB",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 1019.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "iPhone 15 Pro 128GB",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 979.99,
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "productName": "Samsung Galaxy S24 Ultra",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 1199.99,
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "productName": "Samsung Galaxy S24 Ultra",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 1249.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "Samsung Galaxy S24 Ultra",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 1189.99,
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "productName": "Samsung Galaxy S24 Ultra",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 1219.99,
+    "rating": 4.7,
+    "inStock": false
+  },
+  {
+    "productName": "Samsung Galaxy S24 Ultra",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 1169.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 349.99,
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "productName": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 369.99,
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "productName": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 339.99,
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "productName": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 359.99,
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "productName": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 329.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "MacBook Air M2",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 1099.99,
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "productName": "MacBook Air M2",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 1149.99,
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "productName": "MacBook Air M2",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 1089.99,
+    "rating": 4.9,
+    "inStock": false
+  },
+  {
+    "productName": "MacBook Air M2",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 1129.99,
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "productName": "MacBook Air M2",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 1069.99,
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "productName": "Dell XPS 13 Laptop",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 899.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "Dell XPS 13 Laptop",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 949.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "Dell XPS 13 Laptop",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 889.99,
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "productName": "Dell XPS 13 Laptop",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 919.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "Dell XPS 13 Laptop",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 869.99,
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "productName": "LG 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "platform": "Amazon",
+    "price": 599.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "LG 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "platform": "Flipkart",
+    "price": 629.99,
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "productName": "LG 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "platform": "Walmart",
+    "price": 579.99,
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "productName": "LG 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "platform": "Target",
+    "price": 609.99,
+    "rating": 4.5,
+    "inStock": false
+  },
+  {
+    "productName": "LG 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "platform": "eBay",
+    "price": 569.99,
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "productName": "Nike Air Max Shoes",
+    "category": "Fashion",
+    "platform": "Amazon",
+    "price": 129.99,
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "productName": "Nike Air Max Shoes",
+    "category": "Fashion",
+    "platform": "Flipkart",
+    "price": 139.99,
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "productName": "Nike Air Max Shoes",
+    "category": "Fashion",
+    "platform": "Walmart",
+    "price": 124.99,
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "productName": "Nike Air Max Shoes",
+    "category": "Fashion",
+    "platform": "Target",
+    "price": 134.99,
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "productName": "Nike Air Max Shoes",
+    "category": "Fashion",
+    "platform": "eBay",
+    "price": 119.99,
+    "rating": 4.2,
+    "inStock": true
+  }
+]
